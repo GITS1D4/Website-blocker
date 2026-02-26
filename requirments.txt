@@ -1,0 +1,3 @@
+# This project uses the Python Standard Library only.
+# No external dependencies (pip install) are required.
+# Developed and tested on Python 3.11+

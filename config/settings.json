@@ -1,0 +1,10 @@
+{
+  "blocked_websites": [
+    "www.facebook.com", "facebook.com",
+    "www.instagram.com", "instagram.com",
+    "www.twitter.com", "twitter.com"
+  ],
+  "start_time": "09:00:00",
+  "end_time": "17:00:00",
+  "redirect_ip": "127.0.0.1"
+}
